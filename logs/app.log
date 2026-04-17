@@ -1,0 +1,158 @@
+
+2026-04-17 10:48:45,894 | INFO | Query: 'The product does not fit , it is lengthier and wide than what was mentioned in the size chart.' | Mode: friendly
+2026-04-17 10:48:45,894 | INFO | Retrieved 3 docs | Top BM25 score: 6.1066
+2026-04-17 10:48:46,035 | INFO | Mode: friendly | Fallback: False | Temp: 0.7
+2026-04-17 10:48:46,035 | INFO | Response generated successfully
+2026-04-17 10:51:13,597 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 10:51:33,516 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 10:51:34,792 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 10:52:18,067 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 10:52:26,184 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 10:54:48,912 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 10:54:48,915 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 10:54:49,169 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 10:54:49,170 | INFO | Response generated successfully
+2026-04-17 10:56:20,617 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:00:42,943 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:00:52,478 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:01:07,985 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:02:13,888 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 11:02:13,889 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:03:01,189 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:03:03,141 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 11:03:03,142 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:03:03,142 | ERROR | LLM configuration/auth error: SARVAM_API_KEY is missing or invalid. Set it in backend/.env or environment variables.
+2026-04-17 11:03:21,697 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 11:03:21,699 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:03:21,701 | ERROR | LLM configuration/auth error: SARVAM_API_KEY is missing or invalid. Set it in backend/.env or environment variables.
+2026-04-17 11:05:16,830 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:25:32,955 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 11:25:32,959 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:25:32,959 | ERROR | LLM configuration/auth error: SARVAM_API_KEY is missing or invalid. Set it in backend/.env or environment variables.
+2026-04-17 11:30:27,934 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 11:30:27,936 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:30:27,936 | ERROR | LLM configuration/auth error: SARVAM_API_KEY is missing or invalid. Set it in backend/.env or environment variables.
+2026-04-17 11:30:45,008 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 11:30:45,008 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:30:45,008 | ERROR | LLM configuration/auth error: SARVAM_API_KEY is missing or invalid. Set it in backend/.env or environment variables.
+2026-04-17 11:31:03,273 | INFO | Query: 'My product arrived late and damaged. Can I get a refund?' | Mode: strict
+2026-04-17 11:31:03,274 | INFO | Retrieved 3 docs | Top BM25 score: 11.3903
+2026-04-17 11:31:03,274 | ERROR | LLM configuration/auth error: SARVAM_API_KEY is missing or invalid. Set it in backend/.env or environment variables.
+2026-04-17 11:31:51,815 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:32:03,804 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:32:16,146 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:32:28,555 | INFO | Query: 'My product arrived late and damaged. Can I get a refund?' | Mode: strict
+2026-04-17 11:32:28,558 | INFO | Retrieved 3 docs | Top BM25 score: 11.3903
+2026-04-17 11:33:58,162 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 11:33:59,637 | INFO | Query: 'My product arrived late and damaged. Can I get a refund?' | Mode: strict
+2026-04-17 11:33:59,638 | INFO | Retrieved 3 docs | Top BM25 score: 11.3903
+2026-04-17 11:34:00,788 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 11:34:00,816 | INFO | Response generated successfully
+2026-04-17 11:34:11,924 | INFO | Query: 'Size does not fit' | Mode: strict
+2026-04-17 11:34:11,925 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:34:14,043 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 11:34:14,043 | INFO | Response generated successfully
+2026-04-17 11:34:28,041 | INFO | Query: 'Size does not fit' | Mode: strict
+2026-04-17 11:34:28,043 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:34:29,187 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 11:34:29,188 | INFO | Response generated successfully
+2026-04-17 11:34:42,774 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 11:34:42,775 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:34:45,065 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 11:34:45,066 | INFO | Response generated successfully
+2026-04-17 11:34:54,415 | INFO | Query: 'size does not fit' | Mode: friendly
+2026-04-17 11:34:54,431 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 11:34:55,874 | INFO | Mode: friendly | Fallback: False | Temp: 0.7
+2026-04-17 11:34:55,875 | INFO | Response generated successfully
+2026-04-17 11:35:03,222 | INFO | Query: 'mansurah' | Mode: friendly
+2026-04-17 11:35:03,223 | INFO | Retrieved 3 docs | Top BM25 score: 0.0000
+2026-04-17 11:35:03,223 | INFO | Mode: friendly | Fallback: True | Temp: 0.0
+2026-04-17 11:35:03,223 | INFO | Response generated successfully
+2026-04-17 11:35:25,205 | INFO | Query: 'the dell laptop is very buggy' | Mode: friendly
+2026-04-17 11:35:25,221 | INFO | Retrieved 3 docs | Top BM25 score: 0.0000
+2026-04-17 11:35:25,222 | INFO | Mode: friendly | Fallback: True | Temp: 0.0
+2026-04-17 11:35:25,223 | INFO | Response generated successfully
+2026-04-17 11:38:27,241 | INFO | Query: 'multiple accounts are created but nothing is functioning well, each account i am facing password issue' | Mode: strict
+2026-04-17 11:38:27,242 | INFO | Retrieved 3 docs | Top BM25 score: 11.8133
+2026-04-17 11:38:29,409 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 11:38:29,409 | INFO | Response generated successfully
+2026-04-17 11:41:02,004 | INFO | Query: 'multiple accounts are created but nothing is functioning well, each account i am facing password issue' | Mode: friendly
+2026-04-17 11:41:02,005 | INFO | Retrieved 3 docs | Top BM25 score: 11.8133
+2026-04-17 11:41:05,343 | INFO | Mode: friendly | Fallback: False | Temp: 0.7
+2026-04-17 11:41:05,344 | INFO | Response generated successfully
+2026-04-17 11:41:47,483 | INFO | Query: 'multiple accounts are created but nothing is functioning well, each account i am facing password issue' | Mode: friendly
+2026-04-17 11:41:47,492 | INFO | Retrieved 3 docs | Top BM25 score: 11.8133
+2026-04-17 11:41:49,562 | INFO | Mode: friendly | Fallback: False | Temp: 0.7
+2026-04-17 11:41:49,563 | INFO | Response generated successfully
+2026-04-17 11:42:29,723 | INFO | Query: 'multiple accounts are created but nothing is functioning well, each account i am facing email issue' | Mode: friendly
+2026-04-17 11:42:29,724 | INFO | Retrieved 3 docs | Top BM25 score: 10.9471
+2026-04-17 11:42:32,686 | INFO | Mode: friendly | Fallback: False | Temp: 0.7
+2026-04-17 11:42:32,687 | INFO | Response generated successfully
+2026-04-17 11:42:58,124 | INFO | Query: 'A C C O U N T is not functioning' | Mode: friendly
+2026-04-17 11:42:58,125 | INFO | Retrieved 3 docs | Top BM25 score: 0.0000
+2026-04-17 11:42:58,125 | INFO | Mode: friendly | Fallback: True | Temp: 0.0
+2026-04-17 11:42:58,126 | INFO | Response generated successfully
+2026-04-17 11:43:45,345 | INFO | Query: 'A C C O U N T is not functioning' | Mode: friendly
+2026-04-17 11:43:45,347 | INFO | Retrieved 3 docs | Top BM25 score: 0.0000
+2026-04-17 11:43:45,347 | INFO | Mode: friendly | Fallback: True | Temp: 0.0
+2026-04-17 11:43:45,347 | INFO | Response generated successfully
+2026-04-17 16:19:04,720 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 16:19:19,969 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 16:19:19,970 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 16:19:20,188 | ERROR | LLM configuration/auth error: Sarvam API authentication failed. Check SARVAM_API_KEY and API permissions.
+2026-04-17 16:19:33,972 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 16:19:33,973 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 16:19:34,196 | ERROR | LLM configuration/auth error: Sarvam API authentication failed. Check SARVAM_API_KEY and API permissions.
+2026-04-17 16:19:40,204 | INFO | Query: 'My product arrived late and damaged. Can I get a refund?' | Mode: strict
+2026-04-17 16:19:40,206 | INFO | Retrieved 3 docs | Top BM25 score: 11.3903
+2026-04-17 16:19:40,345 | ERROR | LLM configuration/auth error: Sarvam API authentication failed. Check SARVAM_API_KEY and API permissions.
+2026-04-17 16:19:46,923 | INFO | Query: 'My product arrived late and damaged. Can I get a refund?' | Mode: strict
+2026-04-17 16:19:46,958 | INFO | Retrieved 3 docs | Top BM25 score: 11.3903
+2026-04-17 16:19:47,127 | ERROR | LLM configuration/auth error: Sarvam API authentication failed. Check SARVAM_API_KEY and API permissions.
+2026-04-17 19:36:08,954 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 19:36:34,886 | INFO | Query: 'The app keeps crashing and I cannot complete my purchase.' | Mode: strict
+2026-04-17 19:36:34,887 | INFO | Retrieved 3 docs | Top BM25 score: 6.3012
+2026-04-17 19:36:36,771 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 19:36:36,772 | INFO | Response generated successfully
+2026-04-17 19:36:45,492 | INFO | Query: 'size does not fit' | Mode: strict
+2026-04-17 19:36:45,492 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 19:36:47,077 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 19:36:47,077 | INFO | Response generated successfully
+2026-04-17 19:37:00,384 | INFO | Query: 'account not opening' | Mode: strict
+2026-04-17 19:37:00,384 | INFO | Retrieved 3 docs | Top BM25 score: 1.8979
+2026-04-17 19:37:02,506 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 19:37:02,506 | INFO | Response generated successfully
+2026-04-17 19:38:45,888 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 19:38:49,453 | INFO | Query: 'account not opening' | Mode: strict
+2026-04-17 19:38:49,453 | INFO | Retrieved 3 docs | Top BM25 score: 1.8979
+2026-04-17 19:38:51,114 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 19:38:51,114 | INFO | Response generated successfully
+2026-04-17 19:39:08,471 | INFO | Query: 'account not opening what do i do' | Mode: strict
+2026-04-17 19:39:08,473 | INFO | Retrieved 3 docs | Top BM25 score: 1.8979
+2026-04-17 19:39:10,113 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 19:39:10,113 | INFO | Response generated successfully
+2026-04-17 19:46:00,890 | INFO | BM25 Retriever loaded with 7 policy documents
+2026-04-17 19:46:16,832 | INFO | Query: 'size does not fit what do i do' | Mode: strict
+2026-04-17 19:46:16,833 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 19:46:18,098 | INFO | Mode: strict | Fallback: False | Temp: 0.2
+2026-04-17 19:46:18,099 | INFO | Response generated successfully
+2026-04-17 19:48:01,972 | INFO | Query: 'size does not fit what do i do' | Mode: friendly
+2026-04-17 19:48:02,052 | INFO | Retrieved 3 docs | Top BM25 score: 2.1232
+2026-04-17 19:48:05,052 | INFO | Mode: friendly | Fallback: False | Temp: 0.7
+2026-04-17 19:48:05,052 | INFO | Response generated successfully
+2026-04-17 19:48:32,768 | INFO | Query: 'my pant is good but i wont say that' | Mode: friendly
+2026-04-17 19:48:32,768 | INFO | Retrieved 3 docs | Top BM25 score: 0.0000
+2026-04-17 19:48:32,769 | INFO | Mode: friendly | Fallback: True | Temp: 0.0
+2026-04-17 19:48:32,769 | INFO | Response generated successfully
+2026-04-17 20:02:34,510 | INFO | Query: 'westside pants are not fitting properly' | Mode: strict
+2026-04-17 20:02:34,511 | INFO | Retrieved 3 docs | Top BM25 score: 0.0000
+2026-04-17 20:02:34,511 | INFO | Mode: strict | Fallback: True | Temp: 0.0
+2026-04-17 20:02:34,517 | INFO | Response generated successfully
+2026-04-17 20:02:51,086 | INFO | Query: 'The app keeps crashing and I cannot complete my purchase.' | Mode: friendly
+2026-04-17 20:02:51,098 | INFO | Retrieved 3 docs | Top BM25 score: 6.3012
+2026-04-17 20:02:52,607 | INFO | Mode: friendly | Fallback: False | Temp: 0.7
+2026-04-17 20:02:52,608 | INFO | Response generated successfully
+2026-04-17 20:03:23,493 | INFO | Query: 'i have a payment issue' | Mode: friendly
+2026-04-17 20:03:23,493 | INFO | Retrieved 3 docs | Top BM25 score: 2.6662
+2026-04-17 20:03:24,917 | INFO | Mode: friendly | Fallback: False | Temp: 0.7
+2026-04-17 20:03:24,917 | INFO | Response generated successfully
